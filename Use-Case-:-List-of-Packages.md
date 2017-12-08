@@ -7,4 +7,4 @@
 2. The system will calculate and show the total download size of the updates
 
 ## Internet Connection Not Available
-1. The system will notify an error.
+* The system will notify an error.

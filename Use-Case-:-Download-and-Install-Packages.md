@@ -8,9 +8,9 @@
 3. The system will notify the user after update process completes
 
 ## 1. User closes the window while downloading updates
-1. The system will prompt to confirm the action
-2. The application will close if the user confirms.
+* The system will prompt to confirm the action
+* The application will close if the user confirms.
 
 ## 2. User closes the window while installing updates
-1. The system will prompt a warning
-2. The application will close if the user confirms.
+* The system will prompt a warning
+* The application will close if the user confirms.
